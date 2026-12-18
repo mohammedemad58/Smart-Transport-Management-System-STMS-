@@ -1,0 +1,630 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|c:\\users\\mohamed_emad\\desktop\\smarttransportsystem-navy-gold-full\\smarttransportsystem-offline-v2\\smarttransportsystem-main\\work_order.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\work_order.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|c:\\users\\mohamed_emad\\desktop\\smarttransportsystem-navy-gold-full\\smarttransportsystem-offline-v2\\smarttransportsystem-main\\work_order.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\work_order.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|c:\\users\\mohamed_emad\\desktop\\smarttransportsystem-navy-gold-full\\smarttransportsystem-offline-v2\\smarttransportsystem-main\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|c:\\users\\mohamed_emad\\desktop\\smarttransportsystem-navy-gold-full\\smarttransportsystem-offline-v2\\smarttransportsystem-main\\employee_subscriber_management.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\employee_subscriber_management.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|c:\\users\\mohamed_emad\\desktop\\smarttransportsystem-navy-gold-full\\smarttransportsystem-offline-v2\\smarttransportsystem-main\\employee_subscriber_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\employee_subscriber_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\employee_subscriber_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\employee_subscriber_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mohamed_emad\\Downloads\\employee_subscriber_management (1).aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|c:\\users\\mohamed_emad\\desktop\\smarttransportsystem-navy-gold-full\\smarttransportsystem-offline-v2\\smarttransportsystem-main\\subscribers_management.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\subscribers_management.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|c:\\users\\mohamed_emad\\desktop\\smarttransportsystem-navy-gold-full\\smarttransportsystem-offline-v2\\smarttransportsystem-main\\subscribers_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\subscribers_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|c:\\users\\mohamed_emad\\desktop\\smarttransportsystem-navy-gold-full\\smarttransportsystem-offline-v2\\smarttransportsystem-main\\subscribers_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\subscribers_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\vehicle_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\vehicle_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|c:\\users\\mohamed_emad\\desktop\\smarttransportsystem-navy-gold-full\\smarttransportsystem-offline-v2\\smarttransportsystem-main\\traffic_violations.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\traffic_violations.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\driverinquiry.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\driverinquiry.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\toll_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\toll_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\card_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\card_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\car_insurance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\car_insurance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\car_maintenance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\car_maintenance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\lookup_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\lookup_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\routes_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\routes_management.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\fuel_entry.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\fuel_entry.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\traffic_violations.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\traffic_violations.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mohamed_emad\\Downloads\\traffic_violations.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\driverinquiry.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\driverinquiry.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\toll_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\toll_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\driver_register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\driver_register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\driver_register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\driver_register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\lookup_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\lookup_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\car_maintenance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\car_maintenance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\routes_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\routes_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\rolepermissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\rolepermissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\role_permissions.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\role_permissions.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\role_permissions.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\role_permissions.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\smarttransportsystem-main\\vehicle_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3194428-FEB5-4165-B712-3D7FE8353537}|SmartTransportSystem-main\\cars_WebApplication1.csproj|solutionrelative:smarttransportsystem-main\\vehicle_management.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "work_order.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\work_order.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\work_order.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\work_order.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\work_order.aspx.cs",
+              "ViewState": "AgIAADcNAAAAAAAAAAAowFYNAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:15:57.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "work_order.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\work_order.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\work_order.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\work_order.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\work_order.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-17T12:15:34.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "employee_subscriber_management.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\employee_subscriber_management.aspx.designer.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\employee_subscriber_management.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\employee_subscriber_management.aspx.designer.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\employee_subscriber_management.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:11:18.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "employee_subscriber_management.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\employee_subscriber_management.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\employee_subscriber_management.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\employee_subscriber_management.aspx*",
+              "RelativeToolTip": "SmartTransportSystem-main\\employee_subscriber_management.aspx*",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-16T17:01:27.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "employee_subscriber_management.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\employee_subscriber_management.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\employee_subscriber_management.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\employee_subscriber_management.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\employee_subscriber_management.aspx.cs",
+              "ViewState": "AgIAAKUCAAAAAAAAAAAiwMUCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:00:30.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\Site.Master",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\Site.Master",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\Site.Master",
+              "RelativeToolTip": "SmartTransportSystem-main\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-17T12:07:13.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "employee_subscriber_management (1).aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Downloads\\employee_subscriber_management (1).aspx",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\employee_subscriber_management (1).aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Downloads\\employee_subscriber_management (1).aspx",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\employee_subscriber_management (1).aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-17T12:10:50.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "subscribers_management.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\subscribers_management.aspx.designer.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\subscribers_management.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\subscribers_management.aspx.designer.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\subscribers_management.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:10:40.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "subscribers_management.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\subscribers_management.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\subscribers_management.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\subscribers_management.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\subscribers_management.aspx.cs",
+              "ViewState": "AgIAAO4CAAAAAAAAAAAiwA4DAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:10:27.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "subscribers_management.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\subscribers_management.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\subscribers_management.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\subscribers_management.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\subscribers_management.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-17T12:10:04.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "vehicle_management.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\vehicle_management.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\vehicle_management.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\vehicle_management.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\vehicle_management.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T07:22:05.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "traffic_violations.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\traffic_violations.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\traffic_violations.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\traffic_violations.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\traffic_violations.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T12:32:17.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "toll_management.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\toll_management.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\toll_management.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\toll_management.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\toll_management.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T12:21:20.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DriverInquiry.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\DriverInquiry.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\DriverInquiry.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\DriverInquiry.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\DriverInquiry.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-16T17:03:25.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "card_management.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\card_management.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\card_management.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\card_management.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\card_management.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-16T17:02:20.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "car_insurance.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\car_insurance.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\car_insurance.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\car_insurance.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\car_insurance.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-16T17:01:42.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "login.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\login.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\login.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\login.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-16T17:01:10.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "fuel_entry.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\fuel_entry.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\fuel_entry.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\fuel_entry.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\fuel_entry.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-16T16:59:02.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "car_maintenance.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\car_maintenance.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\car_maintenance.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\car_maintenance.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\car_maintenance.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T09:39:02.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "routes_management.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\routes_management.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\routes_management.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\routes_management.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\routes_management.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T07:52:40.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "lookup_management.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\lookup_management.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\lookup_management.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\lookup_management.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\lookup_management.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T10:33:51.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "traffic_violations.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\traffic_violations.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\traffic_violations.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\traffic_violations.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\traffic_violations.aspx.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBACAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T12:32:31.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DriverInquiry.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\DriverInquiry.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\DriverInquiry.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\DriverInquiry.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\DriverInquiry.aspx.cs",
+              "ViewState": "AgIAAIUDAAAAAAAAAAAiwKUDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T12:31:50.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "traffic_violations.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Downloads\\traffic_violations.aspx",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\traffic_violations.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Downloads\\traffic_violations.aspx",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\traffic_violations.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T12:32:06.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "toll_management.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\toll_management.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\toll_management.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\toll_management.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\toll_management.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T12:21:44.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "driver_register.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\driver_register.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\driver_register.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\driver_register.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\driver_register.aspx.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowFcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T12:05:15.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\dashboard.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\dashboard.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\dashboard.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T08:01:40.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\dashboard.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\dashboard.aspx.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAtwMMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T08:01:50.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "lookup_management.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\lookup_management.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\lookup_management.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\lookup_management.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\lookup_management.aspx.cs",
+              "ViewState": "AgIAAHAIAAAAAAAAAAAYwIgIAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:34:32.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "driver_register.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\driver_register.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\driver_register.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\driver_register.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\driver_register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T12:04:38.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "car_maintenance.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\car_maintenance.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\car_maintenance.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\car_maintenance.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\car_maintenance.aspx.cs",
+              "ViewState": "AgIAAGkEAAAAAAAAAAAgwIIEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T09:39:10.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "routes_management.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\routes_management.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\routes_management.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\routes_management.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\routes_management.aspx.cs",
+              "ViewState": "AgIAAAIDAAAAAAAAAAAkwBwDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:52:44.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "role_permissions.aspx",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\role_permissions.aspx",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\role_permissions.aspx",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\role_permissions.aspx",
+              "RelativeToolTip": "SmartTransportSystem-main\\role_permissions.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-15T08:24:57.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RolePermissions.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\RolePermissions.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\RolePermissions.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\RolePermissions.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\RolePermissions.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAtwKMAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T08:25:44.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "role_permissions.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\role_permissions.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\role_permissions.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\role_permissions.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\role_permissions.aspx.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAYwLkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T08:25:06.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "vehicle_management.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\vehicle_management.aspx.cs",
+              "RelativeDocumentMoniker": "SmartTransportSystem-main\\vehicle_management.aspx.cs",
+              "ToolTip": "C:\\Users\\mohamed_emad\\Desktop\\SmartTransportSystem-navy-gold-full\\SmartTransportSystem-offline-v2\\SmartTransportSystem-main\\vehicle_management.aspx.cs",
+              "RelativeToolTip": "SmartTransportSystem-main\\vehicle_management.aspx.cs",
+              "ViewState": "AgIAAAIGAAAAAAAAAAAcwA4GAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:29:14.964Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
